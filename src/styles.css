@@ -1,3 +1,66 @@
-/* You can add global styles to this file, and also import other style files */
+@import "tailwindcss";
 
-@import 'tailwindcss';
+@theme {
+  /* --- Colors --- */
+  --color-on-error: #ffefef;
+  --color-surface-container-lowest: #ffffff;
+  --color-primary-container: #fec4dd;
+  --color-on-secondary-container: #634668;
+  --color-surface-bright: #f9f6f6;
+  --color-primary: #7b4e63;
+  --color-on-primary: #ffeff3;
+  --color-background: #f9f6f6;
+  --color-inverse-on-surface: #9e9c9d;
+  --color-on-error-container: #510017;
+  --color-secondary-container: #fad3fd;
+  --color-primary-fixed: #fec4dd;
+  --color-on-primary-fixed-variant: #714559;
+  --color-outline: #787677;
+  --color-on-tertiary-container: #625c5e;
+  --color-on-secondary-fixed-variant: #6d4f72;
+  --color-error-dim: #a70138;
+  --color-secondary-dim: #624568;
+  --color-on-background: #2f2f2f;
+  --color-on-tertiary-fixed-variant: #6d6669;
+  --color-surface-container: #eae7e8;
+  --color-secondary-fixed-dim: #ebc5ef;
+  --color-tertiary: #605a5c;
+  --color-surface-container-high: #e4e2e2;
+  --color-tertiary-fixed: #fef4f7;
+  --color-on-primary-fixed: #512a3d;
+  --color-surface-tint: #7b4e63;
+  --color-on-tertiary-fixed: #4f4a4c;
+  --color-on-primary-container: #663c50;
+  --color-on-secondary-fixed: #4f3455;
+  --color-tertiary-dim: #544e51;
+  --color-tertiary-fixed-dim: #efe6e9;
+  --color-surface-container-low: #f3f0f0;
+  --color-tertiary-container: #fef4f7;
+  --color-outline-variant: #aeadad;
+  --color-secondary: #6f5174;
+  --color-surface-variant: #dedcdc;
+  --color-secondary-fixed: #fad3fd;
+  --color-inverse-surface: #0e0e0f;
+  --color-surface: #f9f6f6;
+  --color-primary-fixed-dim: #efb7cf;
+  --color-inverse-primary: #fec4dd;
+  --color-error-container: #f74b6d;
+  --color-on-surface-variant: #5c5b5b;
+  --color-on-tertiary: #faf0f3;
+  --color-surface-container-highest: #dedcdc;
+  --color-surface-dim: #d6d4d4;
+  --color-error: #b41340;
+  --color-primary-dim: #6d4357;
+  --color-on-secondary: #ffeefd;
+  --color-on-surface: #2f2f2f;
+
+  /* --- Fonts --- */
+  --font-headline: "Plus Jakarta Sans", ui-sans-serif, system-ui;
+  --font-body: "Be Vietnam Pro", ui-sans-serif, system-ui;
+  --font-label: "Be Vietnam Pro", ui-sans-serif, system-ui;
+
+  /* --- Border Radius --- */
+  --radius-default: 1rem;
+  --radius-lg: 2rem;
+  --radius-xl: 3rem;
+}
